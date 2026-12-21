@@ -1,0 +1,17 @@
+# Dependencies & environments
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Build output
+frontend/dist/
+
+# Secrets (never commit real keys; copy backend/.env.example instead)
+.env
+.env.*
+!.env.example
+
+# OS junk
+.DS_Store
