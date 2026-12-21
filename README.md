@@ -1,4 +1,4 @@
-# Autonomous Customer Churn Intelligence System
+# 📉 ChurnSense: Autonomous Customer Churn Intelligence System
 
 A full-stack AI-powered web application that combines machine learning, multi-agent orchestration, and retrieval-augmented generation (RAG) to analyze customer datasets and generate accurate predictions, insights, and actionable business recommendations.
 
